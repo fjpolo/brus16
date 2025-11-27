@@ -1,0 +1,13 @@
+-d C:\Workspace\FPGA\fjpolo-tangcore\brus16\gowin\impl\gwsynthesis\tn20k.vg
+-p GW2AR-18C-QFN88-8
+-pn GW2AR-LV18QN88C8/I7
+-cst C:\Workspace\FPGA\fjpolo-tangcore\brus16\gowin\src\tn20k\20k.cst
+-cfg C:\Workspace\FPGA\fjpolo-tangcore\brus16\gowin\impl\pnr\device.cfg
+-sdc C:\Workspace\FPGA\fjpolo-tangcore\brus16\gowin\src\tn20k\20k.sdc
+-bit
+-tr
+-ph
+-timing
+-cst_error
+-correct_hold 1
+-route_maxfan 23

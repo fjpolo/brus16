@@ -1,0 +1,117 @@
+{
+ "Device" : "GW2AR-18C",
+ "Files" : [
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/gowin/src/tn20k/gowin_prom/gowin_prom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/gowin/src/tn20k/gowin_sdpb/gowin_sdpb.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/gowin/src/tn20k/gowin_clkdiv/gowin_clkdiv.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/gowin/src/tn20k/gowin_rpll/gowin_rpll.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/gowin/src/tn20k/gowin_sdpb_collisions/gowin_sdpb_collisions.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/gowin/src/tn20k/gowin_sdpb_colors/gowin_sdpb_colors.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/brus16_controller.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/brus16_top.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/bsram.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/button_controller.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/cpu/alu.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/cpu/cpu.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/cpu/rstack.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/cpu/stack.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/dualshock_spi_master.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/gpu/btree_mux.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/gpu/btree_mux_layer.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/gpu/comparator.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/gpu/gpu.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/gpu/gpu_bram.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/gpu/gpu_buffer.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/gpu/gpu_receiver_fsm.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/hdmi.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/prom.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/rect_copy_controller.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/src/vga_controller.sv",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+  "../src"
+ ],
+ "LoopLimit" : 10000,
+ "ResultFile" : "C:/Workspace/FPGA/fjpolo-tangcore/brus16/brus16-standalone/gowin/impl/temp/rtl_parser.result",
+ "Top" : "brus16_top",
+ "VerilogStd" : "sysv",
+ "VhdlStd" : "vhdl_93"
+}
